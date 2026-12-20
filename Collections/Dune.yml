@@ -1,0 +1,25 @@
+# Kometa franchise file
+# Collection definition and individual movie posters (where provided).
+# Poster sources: The Poster Database (TPDb).
+
+collections:
+  Dune Collection:
+    tmdb_company: 726871
+    url_poster: https://theposterdb.com/api/assets/393189
+    sync_mode: sync
+    visible_home: false
+    visible_library: false
+    visible_shared: false
+    sort_title: +003_Dune
+
+metadata:
+  Dune Part 1:
+    match:
+      title: "Dune"
+      year: 2021
+    url_poster: https://theposterdb.com/api/assets/393190
+  Dune Part 2:
+    match:
+      title: "Dune: Part 2"
+      year: 2024
+    url_poster: https://theposterdb.com/api/assets/393191

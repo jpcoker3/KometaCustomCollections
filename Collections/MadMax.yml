@@ -1,0 +1,36 @@
+# Kometa franchise file
+# Collection definition and individual movie posters (where provided).
+# Poster sources: The Poster Database (TPDb).
+
+collections:
+  Mad Max:
+    tmdb_collection: 8945
+    url_poster: https://theposterdb.com/api/assets/8317
+    sync_mode: sync
+    collection_order: release
+    visible_home: false
+    visible_library: false
+    visible_shared: false
+    sort_title: +000_MadMax
+
+metadata:
+  MadMaxFuryRoad:
+    match:
+      title: "Mad Max: Fury Road"
+      year: 2015
+    url_poster: https://theposterdb.com/api/assets/8321
+  MadMax:
+    match:
+      title: "Mad Max"
+      year: 1979
+    url_poster: https://theposterdb.com/api/assets/8318
+  MadMax2:
+    match:
+      title: "Mad Max 2"
+      year: 1981
+    url_poster: https://theposterdb.com/api/assets/8319
+  Batman:
+    match:
+      title: "Mad Max Beyond the Thunderdome"
+      year: 1985
+    url_poster: https://theposterdb.com/api/assets/8320
