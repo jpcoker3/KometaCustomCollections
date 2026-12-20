@@ -1,0 +1,30 @@
+# Kometa franchise file
+# Collection definition and individual movie posters (where provided).
+# Poster sources: The Poster Database (TPDb).
+
+collections:
+  LOTR:
+    tmdb_collection: 119
+    url_poster: https://theposterdb.com/api/assets/33509
+    sync_mode: sync
+    collection_order: release
+    visible_home: false
+    visible_library: false
+    visible_shared: false
+    sort_title: +000_Lord_of_the_rings
+metadata:
+  The Fellowship of the Ring:
+    match:
+      title: 'The Lord of the Rings: The Fellowship of the Ring'
+      year: 2001
+    url_poster: https://theposterdb.com/api/assets/33510
+  The Two Towers:
+    match:
+      title: 'The Lord of the Rings: The Two Towers'
+      year: 2002
+    url_poster: https://theposterdb.com/api/assets/33511
+  Return of the King:
+    match:
+      title: 'The Lord of the Rings: Return of the King'
+      year: 2003
+    url_poster: https://theposterdb.com/api/assets/33512
