@@ -1,0 +1,24 @@
+# Kometa franchise file
+# Collection definition and individual movie posters (where provided).
+# Poster sources: The Poster Database (TPDb).
+
+collections:
+  Spiderman:
+    tmdb_collection:
+    - 556
+    - 531241
+    - 125574
+    - 573436
+    url_poster: https://theposterdb.com/api/assets/45209
+    sync_mode: sync
+    collection_order: release
+    visible_home: false
+    visible_library: false
+    visible_shared: false
+    sort_title: +000_Spiderman
+
+metadata:
+  Batman:
+    match:
+      title: "Spider-Man: Into the Spider-Verse"
+      year: 2018
