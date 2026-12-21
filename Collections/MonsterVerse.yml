@@ -9,7 +9,6 @@ collections:
     - 535313
     - 374512
     - 1474814
-    - 254
     url_poster: https://theposterdb.com/api/assets/170350
     sync_mode: sync
     collection_order: release
